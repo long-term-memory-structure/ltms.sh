@@ -1,0 +1,5 @@
+# The words are for everyone: people, search engines, language models.
+User-agent: *
+Allow: /
+
+Sitemap: https://ltms.sh/sitemap.xml

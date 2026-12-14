@@ -59,7 +59,7 @@ a {
   scroll-margin-block: var(--focus-room);
 }
 
-/* Every link is a target of its own, at least --target-min on each side (no link sits inside a sentence) */
+/* Every link is a target of its own, at least --target-min on each side */
 .skip,
 .bar a,
 .links a,
@@ -68,6 +68,11 @@ td a {
   min-block-size: var(--target-min);
   min-inline-size: var(--target-min);
   padding-block: var(--target-pad-block);
+}
+
+/* The link inside the footer's sentence is a target as tall, and stays part of its line, so the lines keep their distance */
+.credit a {
+  padding-block: calc((var(--target-min) - 1em) / 2);
 }
 
 /* The header: the link home (on every page but the landing) at the start, the language link at the end */
@@ -292,12 +297,6 @@ pre code {
 /* An option (--max) is never broken between its hyphens and its name */
 .nowrap {
   white-space: nowrap;
-}
-
-/* A fact only the site's owner can give: marked, never filled in for him */
-.todo {
-  border: var(--rule-width) dashed var(--rule);
-  padding: var(--code-pad-block) var(--code-pad-inline);
 }
 
 .site-footer {
