@@ -13,6 +13,7 @@ body {
   font-size: var(--text-size);
   font-weight: var(--weight-text);
   line-height: var(--leading);
+  overflow-wrap: break-word;
 }
 
 html[lang|="he"] body {
