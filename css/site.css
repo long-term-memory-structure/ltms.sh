@@ -97,8 +97,8 @@ td a {
   align-items: center;
 }
 
-/* The logo, "3 · Rows": the mark with the name set in its rows, one drawing, inline in the header of every page
-   (the landing's heading, and the link home on the others), in the logo's colour. Its name, for a screen reader
+/* The logo, the LTMS mark and its name (S426; "3 · Rows" before it), one drawing, inline in the header of every page
+   (the landing's heading, and the link home on the others); its name in the logo's colour. Its name, for a screen reader
    and for a reader that does not draw it, is the hidden text beside it. */
 .logo {
   flex: none;

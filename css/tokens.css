@@ -104,8 +104,8 @@
   /* beside a command in right-to-left text, the room for its punctuation: ")" and ":" together, the widest
      such run on the site, are 8.09 px in the table's 15 px text; 0.6em of a command there is 8.28 px */
   --punctuation-room: 0.6em;
-  --logo-width: 8.25rem;
-  --logo-height: 2.8125rem;
+  --logo-width: 7.41rem;            /* the LTMS lockup (S426): 158 by 64, at 3rem high */
+  --logo-height: 3rem;
 
   /* Lines, the focus ring, link targets */
   --rule-width: 1px;
