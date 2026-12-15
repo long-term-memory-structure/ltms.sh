@@ -71,8 +71,9 @@ td a {
   padding-block: var(--target-pad-block);
 }
 
-/* The link inside the footer's sentence is a target as tall, and stays part of its line, so the lines keep their distance */
-.credit a {
+/* A link inside a sentence is a target as tall, and stays part of its line, so the lines keep their distance */
+.credit a,
+main :is(p, li, dd) a {
   padding-block: calc((var(--target-min) - 1em) / 2);
 }
 
